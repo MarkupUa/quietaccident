@@ -126,7 +126,8 @@
       "Dodai Vohniu": "Syncopated electronic pressure with rhythmic Ukrainian vocals.",
       "Chervona Zona": "Dark driving techno built around speed, pressure and movement.",
       "Night Pulse": "Deep sub-bass, Ukrainian vocals and a darker club-focused groove.",
-      "Pid Shkiroiu": "Earth-shaking sub-bass, trumpet accents and haunting Ukrainian whispers."
+      "Pid Shkiroiu": "Earth-shaking sub-bass, trumpet accents and haunting Ukrainian whispers.",
+      "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals."
     }
   },
   "/ua/releases/": {
@@ -148,7 +149,8 @@
       "Додай вогню": "Синкопований електронний ритм і виразний український вокал.",
       "Червона зона": "Темне драйвове техно, побудоване навколо швидкості й напруги.",
       "Нічний пульс": "Глибокий саббас, український вокал і похмурий клубний грув.",
-      "Під шкірою": "Потужний саббас, акценти труби й моторошний український шепіт."
+      "Під шкірою": "Потужний саббас, акценти труби й моторошний український шепіт.",
+      "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом."
     }
   },
   "/releases/night-vector/": {
@@ -452,5 +454,65 @@
       }
     ],
     "videoBeforeEditorial": true
+  },
+  "/releases/shibuya-night/": {
+    "title": "Shibuya Night — Quiet Accident | Japanese Driving Techno",
+    "description": "Shibuya Night by Quiet Accident. Dark Japanese driving techno with heavy bass, shamisen motifs and Ukrainian vocals inspired by Tokyo drift culture.",
+    "h1": "Shibuya Night",
+    "hero": "Shibuya Night by Quiet Accident. Dark Japanese driving techno with heavy bass, shamisen motifs and Ukrainian vocals inspired by Tokyo drift culture.",
+    "aboutHeading": "Dark Japanese Techno for Night Drives",
+    "paragraphs": [
+      "Shibuya Night by Quiet Accident is a high-energy driving techno track inspired by the neon-lit streets of Tokyo, Japanese drift culture and midnight city drives. Deep bass, aggressive electronic rhythms, shamisen-inspired melodies and taiko percussion blend with Ukrainian spoken vocals to create an intense cinematic atmosphere.",
+      "A soundtrack for night drives, JDM culture, automotive videos and fans of dark electronic music. Feel the pulse of Tokyo after midnight."
+    ],
+    "ogTitle": "Shibuya Night — Quiet Accident",
+    "ogDescription": "Neon Tokyo, Japanese techno, heavy bass and Ukrainian vocals. A cinematic soundtrack for midnight drives.",
+    "twitterTitle": "Shibuya Night — Quiet Accident",
+    "twitterDescription": "Dark driving techno inspired by Tokyo nightlife, Japanese instruments and JDM drift culture.",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "artworkAlt": "Shibuya Night by Quiet Accident — black Japanese drift car on neon-lit Tokyo streets at night.",
+    "ogImageAlt": "Shibuya Night by Quiet Accident — black Japanese drift car on neon-lit Tokyo streets at night.",
+    "recordingGenres": [
+      "Techno",
+      "Dark Electronic",
+      "Driving Techno"
+    ],
+    "recordingLanguage": [
+      "uk",
+      "ja",
+      "en"
+    ],
+    "localizedRecordingUrl": true
+  },
+  "/ua/releases/shibuya-night/": {
+    "title": "Shibuya Night — Quiet Accident | Японське техно",
+    "description": "Shibuya Night від Quiet Accident — темне техно з японськими мотивами, потужним басом та українським голосом. Музика для нічних поїздок і дрифту.",
+    "h1": "Shibuya Night",
+    "hero": "Shibuya Night від Quiet Accident — темне техно з японськими мотивами, потужним басом та українським голосом. Музика для нічних поїздок і дрифту.",
+    "aboutHeading": "Темне техно з японськими мотивами для нічних поїздок",
+    "paragraphs": [
+      "Shibuya Night від Quiet Accident — енергійний електронний трек, натхненний неоновими вулицями Токіо, японською культурою дрифту та атмосферою нічного міста. Потужний бас, агресивні ритми техно, мотиви сямісена та барабанів тайко поєднуються з українськими голосовими фрагментами.",
+      "Кінематографічний саундтрек для нічних поїздок, автомобільних відео, шанувальників JDM-культури та темної електронної музики. Відчуй пульс нічного Токіо."
+    ],
+    "ogTitle": "Shibuya Night — Quiet Accident",
+    "ogDescription": "Неонове Токіо, японські мотиви, потужний бас та український голос. Електронний саундтрек нічного міста.",
+    "twitterTitle": "Shibuya Night — Quiet Accident",
+    "twitterDescription": "Темна електронна музика з японськими мотивами, потужним басом та українським голосом.",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "artworkAlt": "Обкладинка Shibuya Night від Quiet Accident із чорним японським спорткаром на неонових вулицях нічного Токіо.",
+    "ogImageAlt": "Обкладинка Shibuya Night від Quiet Accident із чорним японським спорткаром на неонових вулицях нічного Токіо.",
+    "recordingGenres": [
+      "Techno",
+      "Dark Electronic",
+      "Driving Techno"
+    ],
+    "recordingLanguage": [
+      "uk",
+      "ja",
+      "en"
+    ],
+    "localizedRecordingUrl": true
   }
 }

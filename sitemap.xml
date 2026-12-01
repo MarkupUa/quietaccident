@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://quietaccident.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/" />
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://quietaccident.com/releases/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/" />
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://quietaccident.com/releases/pid-shkiroiu/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/pid-shkiroiu/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/pid-shkiroiu/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/pid-shkiroiu/" />
@@ -191,6 +191,16 @@
       <video:duration>155</video:duration>
       <video:publication_date>2026-11-27T08:00:24-08:00</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://quietaccident.com/releases/shibuya-night/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/shibuya-night/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/shibuya-night/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/shibuya-night/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/Shibuya_Night.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://quietaccident.com/releases/street-mode/</loc>
@@ -222,7 +232,7 @@
   </url>
   <url>
     <loc>https://quietaccident.com/ua/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/" />
@@ -304,7 +314,7 @@
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/" />
@@ -386,7 +396,7 @@
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/pid-shkiroiu/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/pid-shkiroiu/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/pid-shkiroiu/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/pid-shkiroiu/" />
@@ -401,6 +411,16 @@
       <video:duration>155</video:duration>
       <video:publication_date>2026-11-27T08:00:24-08:00</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://quietaccident.com/ua/releases/shibuya-night/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/shibuya-night/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/shibuya-night/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/shibuya-night/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/Shibuya_Night.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/street-mode/</loc>
