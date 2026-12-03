@@ -43,12 +43,13 @@
     iTunes:'<path d="M9 5v11a3 3 0 1 0 2 3V9l8-2v7a3 3 0 1 0 2 3V2z"/>',
     'YouTube Music':'<circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor"/><path d="m10 8 6 4-6 4z"/>',
     'Amazon Music':'<path d="M10 3v12a3 3 0 1 0 2 2V7l7-2v8a3 3 0 1 0 2 2V1zM3 21q9 5 18-1l-1-1q-8 4-17 1z"/>',
+    TIDAL:'<path d="M4 5l4 4-4 4-4-4zM12 5l4 4-4 4-4-4zM20 5l4 4-4 4-4-4zM12 13l4 4-4 4-4-4z"/>',
     Deezer:'<path d="M2 16h3v6H2zm4-5h3v11H6zm4-8h3v19h-3zm4 5h3v14h-3zm4-3h3v17h-3z"/>'
   };
   const release = releases.find(r => r.slug === document.body.dataset.release);
   const platforms = document.querySelector('[data-platforms]');
   if(release && platforms){
-    const services = [['Spotify Pre-Save','preSaveUrl'],['Amazon Music','amazonMusicUrl'],['Spotify','spotifyUrl'],['YouTube Music','youtubeMusicUrl'],['Apple Music','appleMusicUrl'],['iTunes','itunesUrl'],['Deezer','deezerUrl']];
+    const services = [['Spotify Pre-Save','preSaveUrl'],['Amazon Music','amazonMusicUrl'],['TIDAL','tidalUrl'],['Spotify','spotifyUrl'],['YouTube Music','youtubeMusicUrl'],['Apple Music','appleMusicUrl'],['iTunes','itunesUrl'],['Deezer','deezerUrl']];
     const links = services.filter(([,key]) => /^https:\/\//.test(release[key] || ''));
     const staticLinks = platforms.querySelectorAll('a.platform');
     if (staticLinks.length) {
