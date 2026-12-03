@@ -49,7 +49,7 @@
   const release = releases.find(r => r.slug === document.body.dataset.release);
   const platforms = document.querySelector('[data-platforms]');
   if(release && platforms){
-    const services = [['Spotify Pre-Save','preSaveUrl'],['Amazon Music','amazonMusicUrl'],['TIDAL','tidalUrl'],['Spotify','spotifyUrl'],['YouTube Music','youtubeMusicUrl'],['Apple Music','appleMusicUrl'],['iTunes','itunesUrl'],['Deezer','deezerUrl']];
+    const services = [['Spotify Pre-Save','preSaveUrl'],['Spotify','spotifyUrl'],['Apple Music','appleMusicUrl'],['YouTube Music','youtubeMusicUrl'],['Amazon Music','amazonMusicUrl'],['TIDAL','tidalUrl'],['iTunes','itunesUrl'],['Deezer','deezerUrl']];
     const links = services.filter(([,key]) => /^https:\/\//.test(release[key] || ''));
     const staticLinks = platforms.querySelectorAll('a.platform');
     if (staticLinks.length) {
