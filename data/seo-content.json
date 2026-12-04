@@ -483,7 +483,8 @@
       "ja",
       "en"
     ],
-    "localizedRecordingUrl": true
+    "localizedRecordingUrl": true,
+    "videoBeforeEditorial": true
   },
   "/ua/releases/shibuya-night/": {
     "title": "Shibuya Night — Quiet Accident | Японське техно",
@@ -513,6 +514,7 @@
       "ja",
       "en"
     ],
-    "localizedRecordingUrl": true
+    "localizedRecordingUrl": true,
+    "videoBeforeEditorial": true
   }
 }

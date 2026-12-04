@@ -201,6 +201,14 @@
     <image:image>
       <image:loc>https://quietaccident.com/assets/images/releases/Shibuya_Night.png</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HKWmdybVibo/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Quiet Accident — Shibuya Night | Japanese Driving Techno &amp; Tokyo Drift Music (Official Visualizer)</video:title>
+      <video:description>Official visualizer for Shibuya Night by Quiet Accident.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/HKWmdybVibo</video:player_loc>
+      <video:duration>146</video:duration>
+      <video:publication_date>2026-12-04T12:13:44+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://quietaccident.com/releases/street-mode/</loc>
@@ -421,6 +429,14 @@
     <image:image>
       <image:loc>https://quietaccident.com/assets/images/releases/Shibuya_Night.png</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HKWmdybVibo/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Quiet Accident — Shibuya Night | Japanese Driving Techno &amp; Tokyo Drift Music (Офіційний візуалайзер)</video:title>
+      <video:description>Офіційний візуалайзер Shibuya Night від Quiet Accident.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/HKWmdybVibo</video:player_loc>
+      <video:duration>146</video:duration>
+      <video:publication_date>2026-12-04T12:13:44+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/street-mode/</loc>
