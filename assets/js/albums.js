@@ -107,7 +107,7 @@ window.QA_ALBUMS = [
         "title": "Night Vector (Instrumental)",
         "titleUk": "Night Vector (Instrumental)",
         "duration": "PT3M59S",
-        "releaseSlug": null
+        "releaseSlug": "night-vector-instrumental"
       },
       {
         "position": 14,

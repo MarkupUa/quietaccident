@@ -128,7 +128,8 @@
       "Night Pulse": "Deep sub-bass, Ukrainian vocals and a darker club-focused groove.",
       "Pid Shkiroiu": "Earth-shaking sub-bass, trumpet accents and haunting Ukrainian whispers.",
       "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals.",
-      "Critical Status": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples."
+      "Critical Status": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples.",
+      "Night Vector (Instrumental)": "Dark instrumental electronic music with deep bass, hypnotic rhythms and cinematic night-drive atmosphere. No vocals. Just sound."
     }
   },
   "/ua/releases/": {
@@ -152,7 +153,8 @@
       "Нічний пульс": "Глибокий саббас, український вокал і похмурий клубний грув.",
       "Під шкірою": "Потужний саббас, акценти труби й моторошний український шепіт.",
       "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом.",
-      "Критичний статус": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами."
+      "Критичний статус": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами.",
+      "Night Vector (Instrumental)": "Темна інструментальна електронна музика з глибоким басом, гіпнотичними ритмами та атмосферою нічних доріг. Без слів. Лише звук."
     }
   },
   "/releases/night-vector/": {
@@ -164,7 +166,14 @@
     "paragraphs": [
       "Night Vector opens the Quiet Accident catalogue with a clear sense of direction: music for the road after dark. Its atmosphere reflects long stretches of highway, moving lights and the moments when an electronic rhythm becomes part of the journey.",
       "As the project's first single, Night Vector establishes the connection between dark electronic music, cinematic imagery and driving energy that runs through later releases. Listen to the track on your preferred streaming platform or watch the official video to experience its night-drive identity."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ALTERNATIVE VERSION",
+      "heading": "Night Vector (Instrumental)",
+      "paragraph": "Experience Night Vector without vocals. Dark electronic sound, deep bass and uninterrupted night-drive atmosphere.",
+      "cta": "Listen to the Instrumental Version ↗",
+      "target": "/releases/night-vector-instrumental/"
+    }
   },
   "/ua/releases/night-vector/": {
     "title": "Night Vector — музика для нічних доріг | Quiet Accident",
@@ -175,7 +184,14 @@
     "paragraphs": [
       "Night Vector відкриває каталог Quiet Accident і задає його головний напрям — музику для дороги після заходу сонця. Атмосфера композиції нагадує довгі автостради, вогні, що пролітають повз, і миті, коли електронний ритм стає частиною подорожі.",
       "Як перший сингл проєкту, Night Vector закладає зв'язок між темною електронною музикою, кінематографічними образами та енергією руху, який простежується й у наступних релізах. Слухай композицію на улюбленій музичній платформі або дивись офіційне відео."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ІНСТРУМЕНТАЛЬНА ВЕРСІЯ",
+      "heading": "Night Vector (Instrumental)",
+      "paragraph": "Відкрий Night Vector без вокалу. Темне електронне звучання, глибокий бас і безперервна атмосфера нічної дороги.",
+      "cta": "Слухати інструментальну версію ↗",
+      "target": "/ua/releases/night-vector-instrumental/"
+    }
   },
   "/releases/street-mode/": {
     "title": "STREET MODE | Driving Electronic Music — Quiet Accident",
@@ -586,5 +602,71 @@
     "recordingDescription": "«Критичний статус» від Quiet Accident — темне індустріальне техно, що поєднує глибокий саббас, механічні ритми, холодний синтетичний голос і виразні українські вокальні фрагменти.",
     "streamingHeading": "Слухати «Критичний статус»",
     "related": "Більше музики від Quiet Accident"
+  },
+  "/releases/night-vector-instrumental/": {
+    "title": "Night Vector (Instrumental) | Night Drive Music — Quiet Accident",
+    "description": "Listen to Night Vector (Instrumental) by Quiet Accident. Dark electronic night-drive music with deep bass, hypnotic rhythms and no vocals.",
+    "h1": "Night Vector (Instrumental)",
+    "hero": "Night Vector (Instrumental) is the vocal-free version of Quiet Accident's debut track. Dark electronic sound, deep bass and hypnotic rhythms create a cinematic atmosphere for night drives, empty highways and cities after midnight.",
+    "catalogueDescription": "Dark instrumental electronic music with deep bass, hypnotic rhythms and cinematic night-drive atmosphere. No vocals. Just sound.",
+    "aboutHeading": "Instrumental Electronic Music for Night Drives",
+    "paragraphs": [
+      "Night Vector (Instrumental) returns to the atmosphere that introduced Quiet Accident: night roads, moving city lights and the feeling of constant forward motion.",
+      "Without vocals, the electronic sound takes centre stage. Deep low frequencies, rhythmic movement and cinematic atmosphere create an uninterrupted listening experience, allowing the music to become part of the journey.",
+      "The instrumental version is designed for listeners who enjoy dark electronic music without spoken or sung vocal elements. Its nocturnal character makes it a natural soundtrack for long drives, late-night listening and automotive-inspired visual experiences.",
+      "Night Vector (Instrumental) offers another perspective on the composition that opened the Quiet Accident catalogue.",
+      "The same night. The same road. No words. Just sound."
+    ],
+    "artworkAlt": "Night Vector (Instrumental) — official instrumental track artwork by Quiet Accident",
+    "ogImageAlt": "Night Vector (Instrumental) by Quiet Accident — official artwork",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "Night Vector (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Electronic",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Night Vector (Instrumental) is the vocal-free version of Quiet Accident's debut track. Dark electronic sound, deep bass and hypnotic rhythms create a cinematic atmosphere for night drives, empty highways and cities after midnight.",
+    "relatedVersion": {
+      "label": "ORIGINAL VERSION",
+      "heading": "Discover the Original Version",
+      "paragraph": "Discover Night Vector, the original debut single by Quiet Accident, and explore another perspective on the track that started the project.",
+      "cta": "Listen to the Original Night Vector ↗",
+      "target": "/releases/night-vector/"
+    }
+  },
+  "/ua/releases/night-vector-instrumental/": {
+    "title": "Night Vector (Instrumental) — музика без вокалу | Quiet Accident",
+    "description": "Слухай Night Vector (Instrumental) від Quiet Accident. Темна інструментальна електронна музика для нічних поїздок із глибоким басом і гіпнотичними ритмами.",
+    "h1": "Night Vector (Instrumental)",
+    "hero": "Night Vector (Instrumental) — інструментальна версія дебютної композиції Quiet Accident. Темне електронне звучання, глибокий бас і гіпнотичні ритми створюють кінематографічну атмосферу нічних поїздок, порожніх автострад і міст після опівночі.",
+    "catalogueDescription": "Темна інструментальна електронна музика з глибоким басом, гіпнотичними ритмами та атмосферою нічних доріг. Без слів. Лише звук.",
+    "aboutHeading": "Інструментальна електронна музика для нічних поїздок",
+    "paragraphs": [
+      "Night Vector (Instrumental) повертає до атмосфери, з якої розпочалася історія Quiet Accident: нічні дороги, міські вогні, що пролітають повз, і відчуття безперервного руху вперед.",
+      "Без вокалу на перший план виходить саме електронне звучання. Глибокі низькі частоти, ритмічний рух і кінематографічна атмосфера створюють безперервний музичний потік, дозволяючи звуку стати частиною подорожі.",
+      "Інструментальна версія створена для слухачів, які віддають перевагу темній електронній музиці без співу та голосових фрагментів. Її нічна атмосфера підходить для тривалих поїздок, прослуховування після опівночі та візуальних образів автомобільної культури.",
+      "Night Vector (Instrumental) пропонує інший погляд на композицію, з якої розпочався музичний каталог Quiet Accident.",
+      "Та сама ніч. Та сама дорога. Без слів. Лише звук."
+    ],
+    "artworkAlt": "Night Vector (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogImageAlt": "Night Vector (Instrumental) від Quiet Accident — офіційна обкладинка",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "Night Vector (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Electronic",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Night Vector (Instrumental) — інструментальна версія дебютної композиції Quiet Accident. Темне електронне звучання, глибокий бас і гіпнотичні ритми створюють кінематографічну атмосферу нічних поїздок, порожніх автострад і міст після опівночі.",
+    "relatedVersion": {
+      "label": "ОРИГІНАЛЬНА ВЕРСІЯ",
+      "heading": "Відкрий оригінальну версію",
+      "paragraph": "Послухай Night Vector — оригінальний дебютний сингл Quiet Accident — та відкрий іншу версію композиції, з якої розпочалася історія проєкту.",
+      "cta": "Слухати оригінальний Night Vector ↗",
+      "target": "/ua/releases/night-vector/"
+    }
   }
 }

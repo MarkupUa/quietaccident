@@ -10,11 +10,16 @@
   const localized = markup => markup.replace(/>([^<]+)</g, (_, text) => '>' + text.replace(/\S[\s\S]*\S|\S/, value => t(value)) + '<').replace(/(alt|aria-label)="([^"]*)"/g, (_, key, value) => key + '="' + t(value) + '"');
   const root = document.body.dataset.root || './';
   const releases = (window.QA_RELEASES || []).filter(r => r.published === true).sort((a,b) => b.releaseDate.localeCompare(a.releaseDate));
+  const homeReleases = releases.filter(r => !r.instrumental && r.type !== 'album-track' && !r.excludeFromHome);
+  const versions = releases.filter(r => r.originalReleaseSlug);
+  const parents = releases.filter(r => !r.originalReleaseSlug);
+  const catalogueReleases = parents.flatMap(parent => [...versions.filter(r => r.originalReleaseSlug === parent.slug), parent]);
+  catalogueReleases.push(...versions.filter(r => !parents.some(parent => parent.slug === r.originalReleaseSlug)));
   const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const date = s => new Date(s + 'T12:00:00Z').toLocaleDateString(uk ? 'uk-UA' : 'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
   const title = r => uk ? (r.titleUk || t(r.title)) : r.title;
   const url = r => `${uk ? '/ua' : ''}/releases/${r.slug}/`;
-  const art = r => `<div class="artwork"><div class="art-placeholder" hidden><small>QUIET ACCIDENT</small><strong>${escape(title(r))}</strong><small class="art-label">SINGLE / ${r.releaseDate.slice(0,4)}</small></div><img src="${root + escape(r.artwork)}" alt="${escape(title(r))} — official single artwork" width="1254" height="1254" loading="lazy" decoding="async"></div>`;
+  const art = r => `<div class="artwork"><div class="art-placeholder" hidden><small>QUIET ACCIDENT</small><strong>${escape(title(r))}</strong><small class="art-label">${r.instrumental ? (uk ? 'ІНСТРУМЕНТАЛ' : 'INSTRUMENTAL') : (uk ? 'СИНГЛ' : 'SINGLE')} / ${r.releaseDate.slice(0,4)}</small></div><img src="${root + escape(r.artwork)}" alt="${escape(uk ? (r.artworkAltUk || title(r) + ' — official single artwork') : (r.artworkAlt || title(r) + ' — official single artwork'))}" width="1254" height="1254" loading="lazy" decoding="async"></div>`;
   function loadArtwork(scope = document) {
     scope.querySelectorAll('.artwork img').forEach(img => {
       const placeholder = img.previousElementSibling;
@@ -32,11 +37,11 @@
     // Static HTML is authoritative; stale catalogue scripts must not erase it.
     if (grid.querySelector('.release-card')) return;
     const heading = grid.hasAttribute('data-home-catalogue') ? 'h3' : 'h2';
-    const catalogue = grid.hasAttribute('data-home-catalogue') ? releases.slice(1, 4) : releases;
+    const catalogue = grid.hasAttribute('data-home-catalogue') ? homeReleases.slice(1, 4) : catalogueReleases;
     grid.innerHTML = localized(catalogue.map(r => `<a class="release-card" href="${url(r)}">${art(r)}<div class="card-info"><div><${heading}>${escape(title(r))}</${heading}><time class="date" datetime="${r.releaseDate}">${date(r.releaseDate)}</time></div><span class="card-arrow" aria-hidden="true">↗</span></div><span class="text-link">View Release</span></a>`).join(''));
   });
   const latest = document.querySelector('[data-latest]');
-  if(latest && !latest.querySelector('h2') && releases.length){const r = releases[0];latest.innerHTML = localized(`<a href="${url(r)}" aria-label="View ${escape(title(r))}">${art(r)}</a><div class="latest-copy"><p class="eyebrow red">${r.status === 'upcoming' ? 'Upcoming release / Single' : 'Latest Single'}</p><h2>${escape(title(r))}</h2><p class="date"><time datetime="${r.releaseDate}">${date(r.releaseDate)}</time></p><p class="lede">${escape(uk ? (r.descriptionUk || t(r.description)) : r.description)}</p><a class="button" href="${url(r)}">View Release <span aria-hidden="true">↗</span></a></div>`);}
+  if(latest && !latest.querySelector('h2') && homeReleases.length){const r = homeReleases[0];latest.innerHTML = localized(`<a href="${url(r)}" aria-label="View ${escape(title(r))}">${art(r)}</a><div class="latest-copy"><p class="eyebrow red">${r.status === 'upcoming' ? 'Upcoming release / Single' : 'Latest Single'}</p><h2>${escape(title(r))}</h2><p class="date"><time datetime="${r.releaseDate}">${date(r.releaseDate)}</time></p><p class="lede">${escape(uk ? (r.descriptionUk || t(r.description)) : r.description)}</p><a class="button" href="${url(r)}">View Release <span aria-hidden="true">↗</span></a></div>`);}
   const icons = {
     Spotify:'<circle cx="12" cy="12" r="11"/><path d="M6 9q6-3 12 1M7 12q5-2 10 1M8 15q4-1 8 1" fill="none" stroke="#121214" stroke-width="1.5" stroke-linecap="round"/>',
     'Apple Music':'<path d="M9 5v11a3 3 0 1 0 2 3V9l8-2v7a3 3 0 1 0 2 3V2z"/>',
