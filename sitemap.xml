@@ -251,6 +251,16 @@
     </video:video>
   </url>
   <url>
+    <loc>https://quietaccident.com/releases/street-mode-instrumental/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/street-mode-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/street-mode-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/street-mode-instrumental/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/STREET_MODE-instrumental.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://quietaccident.com/ua/about/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/about/" />
@@ -499,5 +509,15 @@
       <video:duration>219</video:duration>
       <video:publication_date>2026-10-02T08:00:06-07:00</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://quietaccident.com/ua/releases/street-mode-instrumental/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/street-mode-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/street-mode-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/street-mode-instrumental/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/STREET_MODE-instrumental.png</image:loc>
+    </image:image>
   </url>
 </urlset>

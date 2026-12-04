@@ -129,7 +129,8 @@
       "Pid Shkiroiu": "Earth-shaking sub-bass, trumpet accents and haunting Ukrainian whispers.",
       "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals.",
       "Critical Status": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples.",
-      "Night Vector (Instrumental)": "Dark instrumental electronic music with deep bass, hypnotic rhythms and cinematic night-drive atmosphere. No vocals. Just sound."
+      "Night Vector (Instrumental)": "Dark instrumental electronic music with deep bass, hypnotic rhythms and cinematic night-drive atmosphere. No vocals. Just sound.",
+      "STREET MODE (Instrumental)": "Dark instrumental techno with deep bass, driving rhythms and the atmosphere of a city after midnight."
     }
   },
   "/ua/releases/": {
@@ -154,7 +155,8 @@
       "Під шкірою": "Потужний саббас, акценти труби й моторошний український шепіт.",
       "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом.",
       "Критичний статус": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами.",
-      "Night Vector (Instrumental)": "Темна інструментальна електронна музика з глибоким басом, гіпнотичними ритмами та атмосферою нічних доріг. Без слів. Лише звук."
+      "Night Vector (Instrumental)": "Темна інструментальна електронна музика з глибоким басом, гіпнотичними ритмами та атмосферою нічних доріг. Без слів. Лише звук.",
+      "STREET MODE (Instrumental)": "Темне інструментальне техно з глибоким басом, драйвовими ритмами й атмосферою міста після опівночі."
     }
   },
   "/releases/night-vector/": {
@@ -202,7 +204,14 @@
     "paragraphs": [
       "The city changes character after dark. Streets become quieter, lights stand out against the surrounding darkness and every movement feels more deliberate. STREET MODE builds its identity around that after-hours atmosphere.",
       "This release explores a more street-focused side of Quiet Accident's dark electronic sound, keeping movement and nocturnal tension at the centre. It belongs to the project's growing collection of electronic tracks for night drives, automotive visuals and listening after midnight."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "INSTRUMENTAL VERSION",
+      "heading": "STREET MODE (Instrumental)",
+      "paragraph": "Experience STREET MODE without vocals. Deep bass, driving electronic rhythms and uninterrupted urban night-drive atmosphere.",
+      "cta": "Listen to the Instrumental Version ↗",
+      "target": "/releases/street-mode-instrumental/"
+    }
   },
   "/ua/releases/street-mode/": {
     "title": "STREET MODE — драйвова електронна музика | Quiet Accident",
@@ -213,7 +222,14 @@
     "paragraphs": [
       "Після настання темряви місто змінюється. Вулиці стають тихішими, вогні яскравіше вирізняються на темному тлі, а кожен рух здається більш зосередженим. Саме ця атмосфера лежить в основі STREET MODE.",
       "Реліз розкриває міський бік електронного звучання Quiet Accident, залишаючи нічний рух і напругу в центрі уваги. Це частина музичного каталогу, створеного для нічних поїздок, автомобільних відео та прослуховування після опівночі."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ІНСТРУМЕНТАЛЬНА ВЕРСІЯ",
+      "heading": "STREET MODE (Instrumental)",
+      "paragraph": "Відчуй STREET MODE без вокалу. Глибокий бас, драйвові електронні ритми й атмосфера нічного міста.",
+      "cta": "Слухати інструментальну версію ↗",
+      "target": "/ua/releases/street-mode-instrumental/"
+    }
   },
   "/releases/midnight-shchedryk/": {
     "title": "Midnight Shchedryk | Ukrainian Dark Techno — Quiet Accident",
@@ -667,6 +683,78 @@
       "paragraph": "Послухай Night Vector — оригінальний дебютний сингл Quiet Accident — та відкрий іншу версію композиції, з якої розпочалася історія проєкту.",
       "cta": "Слухати оригінальний Night Vector ↗",
       "target": "/ua/releases/night-vector/"
+    }
+  },
+  "/releases/street-mode-instrumental/": {
+    "title": "STREET MODE (Instrumental) | Dark Driving Techno — Quiet Accident",
+    "description": "Listen to STREET MODE (Instrumental) by Quiet Accident. Dark instrumental techno, deep bass, driving electronic rhythms and a nocturnal urban atmosphere.",
+    "h1": "STREET MODE (Instrumental)",
+    "hero": "STREET MODE (Instrumental) takes the dark electronic sound of Quiet Accident into the streets after midnight. Deep bass, driving rhythms and urban tension create an immersive instrumental soundtrack without vocals.",
+    "catalogueDescription": "Dark instrumental techno with deep bass, driving rhythms and the atmosphere of a city after midnight.",
+    "aboutHeading": "Dark Instrumental Techno for Night Drives",
+    "paragraphs": [
+      "When the city falls silent, the rhythm takes over.",
+      "STREET MODE (Instrumental) explores the atmosphere of nocturnal streets, illuminated tunnels and neon reflections on asphalt. Without vocals, the focus shifts entirely to the electronic rhythm, deep low frequencies and continuous sense of movement.",
+      "The instrumental version reveals another side of the original STREET MODE, allowing its electronic atmosphere to unfold without words. It is music for urban night drives, late-night listening, automotive visuals and fans of dark instrumental techno.",
+      "No voices. No distractions. Just the city and the rhythm."
+    ],
+    "artworkAlt": "STREET MODE (Instrumental) — official artwork by Quiet Accident",
+    "ogImageAlt": "STREET MODE (Instrumental) — official artwork by Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "STREET MODE (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "STREET MODE (Instrumental) takes the dark electronic sound of Quiet Accident into the streets after midnight. Deep bass, driving rhythms and urban tension create an immersive instrumental soundtrack without vocals.",
+    "relatedVersion": {
+      "label": "ORIGINAL VERSION",
+      "heading": "STREET MODE",
+      "paragraph": "Discover the original STREET MODE by Quiet Accident and experience another side of its dark urban electronic atmosphere.",
+      "cta": "Listen to the Original Version ↗",
+      "target": "/releases/street-mode/",
+      "relatedMusic": {
+        "text": "Continue your night-drive journey with Night Vector (Instrumental).",
+        "target": "/releases/night-vector-instrumental/"
+      }
+    }
+  },
+  "/ua/releases/street-mode-instrumental/": {
+    "title": "STREET MODE (Instrumental) — драйвове техно без вокалу | Quiet Accident",
+    "description": "Слухай STREET MODE (Instrumental) від Quiet Accident. Темне інструментальне техно, глибокий бас, драйвові ритми й атмосфера нічного міста.",
+    "h1": "STREET MODE (Instrumental)",
+    "hero": "STREET MODE (Instrumental) переносить темне електронне звучання Quiet Accident на міські вулиці після опівночі. Глибокий бас, драйвові ритми й урбаністична напруга створюють атмосферний інструментальний саундтрек без вокалу.",
+    "catalogueDescription": "Темне інструментальне техно з глибоким басом, драйвовими ритмами й атмосферою міста після опівночі.",
+    "aboutHeading": "Темне інструментальне техно для нічних поїздок",
+    "paragraphs": [
+      "Коли місто затихає, залишається ритм.",
+      "STREET MODE (Instrumental) передає атмосферу нічних вулиць, освітлених тунелів і неонових відблисків на асфальті. Без вокалу вся увага зосереджується на електронному ритмі, глибоких низьких частотах і відчутті безперервного руху.",
+      "Інструментальна версія розкриває інший бік оригінальної композиції STREET MODE, дозволяючи її електронній атмосфері розгорнутися без слів. Це музика для нічних поїздок містом, прослуховування після опівночі, автомобільних відео та шанувальників темного інструментального техно.",
+      "Без голосів. Без зайвого. Лише місто та ритм."
+    ],
+    "artworkAlt": "STREET MODE (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogImageAlt": "STREET MODE (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "STREET MODE (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "STREET MODE (Instrumental) переносить темне електронне звучання Quiet Accident на міські вулиці після опівночі. Глибокий бас, драйвові ритми й урбаністична напруга створюють атмосферний інструментальний саундтрек без вокалу.",
+    "relatedVersion": {
+      "label": "ОРИГІНАЛЬНА ВЕРСІЯ",
+      "heading": "STREET MODE",
+      "paragraph": "Відкрий оригінальну композицію STREET MODE від Quiet Accident та відчуй інший бік її темної електронної атмосфери нічного міста.",
+      "cta": "Слухати оригінальну версію ↗",
+      "target": "/ua/releases/street-mode/",
+      "relatedMusic": {
+        "text": "Продовж нічну музичну подорож разом із Night Vector (Instrumental).",
+        "target": "/ua/releases/night-vector-instrumental/"
+      }
     }
   }
 }

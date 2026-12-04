@@ -114,7 +114,7 @@ window.QA_ALBUMS = [
         "title": "STREET MODE (Instrumental)",
         "titleUk": "STREET MODE (Instrumental)",
         "duration": "PT3M39S",
-        "releaseSlug": null
+        "releaseSlug": "street-mode-instrumental"
       },
       {
         "position": 15,
