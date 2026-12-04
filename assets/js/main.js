@@ -36,7 +36,7 @@
     grid.innerHTML = localized(catalogue.map(r => `<a class="release-card" href="${url(r)}">${art(r)}<div class="card-info"><div><${heading}>${escape(title(r))}</${heading}><time class="date" datetime="${r.releaseDate}">${date(r.releaseDate)}</time></div><span class="card-arrow" aria-hidden="true">↗</span></div><span class="text-link">View Release</span></a>`).join(''));
   });
   const latest = document.querySelector('[data-latest]');
-  if(latest && !latest.querySelector('h2') && releases.length){const r = releases[0];latest.innerHTML = localized(`<a href="${url(r)}" aria-label="View ${escape(title(r))}">${art(r)}</a><div class="latest-copy"><p class="eyebrow red">${r.status === 'upcoming' ? 'Upcoming release' : 'Latest release'} / Single</p><h2>${escape(title(r))}</h2><p class="date"><time datetime="${r.releaseDate}">${date(r.releaseDate)}</time></p><p class="lede">${escape(uk ? (r.descriptionUk || t(r.description)) : r.description)}</p><a class="button" href="${url(r)}">View Release <span aria-hidden="true">↗</span></a></div>`);}
+  if(latest && !latest.querySelector('h2') && releases.length){const r = releases[0];latest.innerHTML = localized(`<a href="${url(r)}" aria-label="View ${escape(title(r))}">${art(r)}</a><div class="latest-copy"><p class="eyebrow red">${r.status === 'upcoming' ? 'Upcoming release / Single' : 'Latest Single'}</p><h2>${escape(title(r))}</h2><p class="date"><time datetime="${r.releaseDate}">${date(r.releaseDate)}</time></p><p class="lede">${escape(uk ? (r.descriptionUk || t(r.description)) : r.description)}</p><a class="button" href="${url(r)}">View Release <span aria-hidden="true">↗</span></a></div>`);}
   const icons = {
     Spotify:'<circle cx="12" cy="12" r="11"/><path d="M6 9q6-3 12 1M7 12q5-2 10 1M8 15q4-1 8 1" fill="none" stroke="#121214" stroke-width="1.5" stroke-linecap="round"/>',
     'Apple Music':'<path d="M9 5v11a3 3 0 1 0 2 3V9l8-2v7a3 3 0 1 0 2 3V2z"/>',
@@ -47,7 +47,7 @@
     Audiomack:'<path d="M2 14h3l2-7 3 13 3-17 3 15 2-8 2 4h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
     Deezer:'<path d="M2 16h3v6H2zm4-5h3v11H6zm4-8h3v19h-3zm4 5h3v14h-3zm4-3h3v17h-3z"/>'
   };
-  const release = releases.find(r => r.slug === document.body.dataset.release);
+  const release = releases.find(r => r.slug === document.body.dataset.release) || (window.QA_ALBUMS || []).find(a => a.published && a.slug === document.body.dataset.album);
   const platforms = document.querySelector('[data-platforms]');
   if(release && platforms){
     const services = [['Spotify Pre-Save','preSaveUrl'],['Spotify','spotifyUrl'],['Apple Music','appleMusicUrl'],['YouTube Music','youtubeMusicUrl'],['Amazon Music','amazonMusicUrl'],['TIDAL','tidalUrl'],['iTunes','itunesUrl'],['Deezer','deezerUrl'],['Audiomack','audiomackUrl']];
