@@ -131,6 +131,16 @@
     </video:video>
   </url>
   <url>
+    <loc>https://quietaccident.com/releases/midnight-shchedryk-instrumental/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/midnight-shchedryk-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/midnight-shchedryk-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/midnight-shchedryk-instrumental/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/Midnight-Shchedryk-instremental.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://quietaccident.com/releases/neon-between-us/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/neon-between-us/" />
@@ -389,6 +399,16 @@
       <video:duration>221</video:duration>
       <video:publication_date>2026-10-09T08:00:14-07:00</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://quietaccident.com/ua/releases/midnight-shchedryk-instrumental/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/midnight-shchedryk-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/midnight-shchedryk-instrumental/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/midnight-shchedryk-instrumental/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/Midnight-Shchedryk-instremental.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/neon-between-us/</loc>

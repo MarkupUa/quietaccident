@@ -121,7 +121,7 @@ window.QA_ALBUMS = [
         "title": "Midnight Shchedryk (Instrumental)",
         "titleUk": "Midnight Shchedryk (Instrumental)",
         "duration": "PT3M41S",
-        "releaseSlug": null
+        "releaseSlug": "midnight-shchedryk-instrumental"
       }
     ],
     "videoUrl": "",

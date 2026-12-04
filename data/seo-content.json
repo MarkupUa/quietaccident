@@ -130,7 +130,8 @@
       "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals.",
       "Critical Status": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples.",
       "Night Vector (Instrumental)": "Dark instrumental electronic music with deep bass, hypnotic rhythms and cinematic night-drive atmosphere. No vocals. Just sound.",
-      "STREET MODE (Instrumental)": "Dark instrumental techno with deep bass, driving rhythms and the atmosphere of a city after midnight."
+      "STREET MODE (Instrumental)": "Dark instrumental techno with deep bass, driving rhythms and the atmosphere of a city after midnight.",
+      "Midnight Shchedryk (Instrumental)": "The iconic Ukrainian Shchedryk motif reimagined as cinematic instrumental dark techno with deep bass and cold synthesizers."
     }
   },
   "/ua/releases/": {
@@ -156,7 +157,8 @@
       "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом.",
       "Критичний статус": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами.",
       "Night Vector (Instrumental)": "Темна інструментальна електронна музика з глибоким басом, гіпнотичними ритмами та атмосферою нічних доріг. Без слів. Лише звук.",
-      "STREET MODE (Instrumental)": "Темне інструментальне техно з глибоким басом, драйвовими ритмами й атмосферою міста після опівночі."
+      "STREET MODE (Instrumental)": "Темне інструментальне техно з глибоким басом, драйвовими ритмами й атмосферою міста після опівночі.",
+      "Midnight Shchedryk (Instrumental)": "Знаменитий мотив українського «Щедрика» у кінематографічному інструментальному техно з глибоким басом і холодними синтезаторами."
     }
   },
   "/releases/night-vector/": {
@@ -240,7 +242,14 @@
     "paragraphs": [
       "Midnight Shchedryk connects a familiar Ukrainian musical motif with the darker electronic world of Quiet Accident. Instead of presenting the melody in a traditional setting, the track places it within a driving techno atmosphere shaped by low frequencies, cold synthesizer textures and increasing tension.",
       "The recognizable motif provides a melodic anchor while the electronic arrangement takes the music in a different direction. The result brings Ukrainian musical heritage into the project's cinematic night-drive aesthetic, leading toward a forceful final section."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "INSTRUMENTAL VERSION",
+      "heading": "Midnight Shchedryk (Instrumental)",
+      "paragraph": "Experience the iconic Ukrainian melody without vocals. Deep bass, cold synthesizers and cinematic instrumental techno.",
+      "cta": "Listen to the Instrumental Version ↗",
+      "target": "/releases/midnight-shchedryk-instrumental/"
+    }
   },
   "/ua/releases/midnight-shchedryk/": {
     "title": "Midnight Shchedryk — «Щедрик» у темному техно | Quiet Accident",
@@ -251,7 +260,14 @@
     "paragraphs": [
       "Midnight Shchedryk поєднує знайомий український музичний мотив із темним електронним світом Quiet Accident. Замість традиційного звучання мелодія опиняється в атмосфері драйвового техно, яку формують низькі частоти, холодні синтезаторні текстури та напруга, що поступово наростає.",
       "Упізнаваний мотив залишається мелодійною основою, тоді як електронне аранжування веде композицію в новому напрямку. Так українська музична спадщина стає частиною кінематографічної атмосфери нічної дороги."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ІНСТРУМЕНТАЛЬНА ВЕРСІЯ",
+      "heading": "Midnight Shchedryk (Instrumental)",
+      "paragraph": "Відчуй знамениту українську мелодію без вокалу. Глибокий бас, холодні синтезатори та кінематографічне інструментальне техно.",
+      "cta": "Слухати інструментальну версію ↗",
+      "target": "/ua/releases/midnight-shchedryk-instrumental/"
+    }
   },
   "/releases/halia-drift/": {
     "title": "Halia Drift | Ukrainian Folk Meets Dark Techno — Quiet Accident",
@@ -755,6 +771,94 @@
         "text": "Продовж нічну музичну подорож разом із Night Vector (Instrumental).",
         "target": "/ua/releases/night-vector-instrumental/"
       }
+    }
+  },
+  "/releases/midnight-shchedryk-instrumental/": {
+    "title": "Midnight Shchedryk (Instrumental) | Ukrainian Dark Techno — Quiet Accident",
+    "description": "Midnight Shchedryk (Instrumental) by Quiet Accident transforms the iconic Ukrainian Shchedryk melody into cinematic dark techno with deep bass and no vocals.",
+    "h1": "Midnight Shchedryk (Instrumental)",
+    "hero": "Midnight Shchedryk (Instrumental) brings the iconic Ukrainian four-note Shchedryk motif into the world of dark instrumental techno. Deep bass, cold synthesizers and cinematic electronic rhythms create a powerful night-drive atmosphere without vocals.",
+    "catalogueDescription": "The iconic Ukrainian Shchedryk motif reimagined as cinematic instrumental dark techno with deep bass and cold synthesizers.",
+    "aboutHeading": "Ukrainian Shchedryk Reimagined as Instrumental Dark Techno",
+    "paragraphs": [
+      "Four notes. Centuries of musical heritage. A completely different atmosphere.",
+      "Midnight Shchedryk (Instrumental) reimagines the famous Ukrainian melody associated internationally with Carol of the Bells through the dark electronic sound of Quiet Accident.",
+      "Without vocals, the recognizable melodic motif becomes the central element of the composition. Deep low frequencies, cold synthesizer textures and driving electronic rhythms transform the familiar melody into a cinematic journey through darkness.",
+      "Moving beyond its traditional seasonal associations, the track connects Ukrainian musical heritage with modern instrumental techno and night-drive culture.",
+      "A timeless melody. A darker world. No words needed."
+    ],
+    "artworkAlt": "Midnight Shchedryk (Instrumental) — official Ukrainian dark techno artwork by Quiet Accident",
+    "ogImageAlt": "Midnight Shchedryk (Instrumental) — official Ukrainian dark techno artwork by Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "Midnight Shchedryk (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Midnight Shchedryk (Instrumental) brings the iconic Ukrainian four-note Shchedryk motif into the world of dark instrumental techno. Deep bass, cold synthesizers and cinematic electronic rhythms create a powerful night-drive atmosphere without vocals.",
+    "relatedVersion": {
+      "label": "ORIGINAL VERSION",
+      "heading": "Midnight Shchedryk",
+      "paragraph": "Discover the original Midnight Shchedryk by Quiet Accident, where Ukrainian musical heritage meets cinematic dark driving techno.",
+      "cta": "Listen to the Original Version ↗",
+      "target": "/releases/midnight-shchedryk/",
+      "relatedMusicIntro": "Continue your journey through the instrumental world of Quiet Accident:",
+      "relatedMusicLinks": [
+        {
+          "text": "Night Vector (Instrumental)",
+          "target": "/releases/night-vector-instrumental/"
+        },
+        {
+          "text": "STREET MODE (Instrumental)",
+          "target": "/releases/street-mode-instrumental/"
+        }
+      ]
+    }
+  },
+  "/ua/releases/midnight-shchedryk-instrumental/": {
+    "title": "Midnight Shchedryk (Instrumental) — «Щедрик» у темному техно | Quiet Accident",
+    "description": "Midnight Shchedryk (Instrumental) від Quiet Accident — інструментальне переосмислення українського «Щедрика» у стилі темного техно з глибоким басом.",
+    "h1": "Midnight Shchedryk (Instrumental)",
+    "hero": "Midnight Shchedryk (Instrumental) переносить знаменитий чотиринотний мотив українського «Щедрика» у світ темного інструментального техно. Глибокий бас, холодні синтезатори та кінематографічні електронні ритми створюють атмосферу нічної дороги без вокалу.",
+    "catalogueDescription": "Знаменитий мотив українського «Щедрика» у кінематографічному інструментальному техно з глибоким басом і холодними синтезаторами.",
+    "aboutHeading": "Український «Щедрик» у темному інструментальному техно",
+    "paragraphs": [
+      "Чотири ноти. Століття музичної спадщини. Зовсім інша атмосфера.",
+      "Midnight Shchedryk (Instrumental) переосмислює відому українську мелодію «Щедрика», яка здобула світову популярність завдяки Carol of the Bells, крізь темне електронне звучання Quiet Accident.",
+      "Без вокалу впізнаваний мелодійний мотив стає центральним елементом композиції. Глибокі низькі частоти, холодні синтезаторні текстури та драйвові електронні ритми перетворюють знайому мелодію на кінематографічну подорож крізь темряву.",
+      "Виходячи за межі традиційних святкових асоціацій, композиція поєднує українську музичну спадщину із сучасним інструментальним техно та атмосферою нічних поїздок.",
+      "Мелодія поза часом. Темніший світ. Слова не потрібні."
+    ],
+    "artworkAlt": "Midnight Shchedryk (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogImageAlt": "Midnight Shchedryk (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "Midnight Shchedryk (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Midnight Shchedryk (Instrumental) переносить знаменитий чотиринотний мотив українського «Щедрика» у світ темного інструментального техно. Глибокий бас, холодні синтезатори та кінематографічні електронні ритми створюють атмосферу нічної дороги без вокалу.",
+    "relatedVersion": {
+      "label": "ОРИГІНАЛЬНА ВЕРСІЯ",
+      "heading": "Midnight Shchedryk",
+      "paragraph": "Відкрий оригінальну композицію Midnight Shchedryk від Quiet Accident, у якій українська музична спадщина поєднується з кінематографічним темним техно.",
+      "cta": "Слухати оригінальну версію ↗",
+      "target": "/ua/releases/midnight-shchedryk/",
+      "relatedMusicIntro": "Продовж подорож інструментальним світом Quiet Accident:",
+      "relatedMusicLinks": [
+        {
+          "text": "Night Vector (Instrumental)",
+          "target": "/ua/releases/night-vector-instrumental/"
+        },
+        {
+          "text": "STREET MODE (Instrumental)",
+          "target": "/ua/releases/street-mode-instrumental/"
+        }
+      ]
     }
   }
 }
