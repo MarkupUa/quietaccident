@@ -32,8 +32,9 @@ for page in pages:
   candidates=[(w,src.removesuffix('.png')+f'-{w}.png') for w in [480,800] if (ROOT/(src.removesuffix('.png')+f'-{w}.png').lstrip('/')).exists()]
   with Image.open(path) as image:full_width=image.width
   candidates.append((full_width,src));srcset=', '.join(f'{url} {width}w' for width,url in candidates)
-  attributes=f' srcset="{srcset}" sizes="{sizes(page,index)}" decoding="async"'
-  if page.parent.parent.name=='releases':
+  image_sizes='80px' if 'class="album-thumb"' in tag else '(max-width: 649px) calc(100vw - 40px), 320px' if 'class="album-card-image"' in tag else sizes(page,index)
+  attributes=f' srcset="{srcset}" sizes="{image_sizes}" decoding="async"'
+  if page.parent.parent.name=='releases' and index==0:
    tag=re.sub(r'\s+loading="[^"]*"','',tag);attributes+=' fetchpriority="high"'
   return tag[:-1]+attributes+'>'
  text=re.sub(r'<img\b[^>]*\bsrc="/assets/images/releases/[^\"]+\.png"[^>]*>',update,text)

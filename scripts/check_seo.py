@@ -156,7 +156,9 @@ for release_page in (ROOT / "releases").glob("*/index.html"):
     block = re.search(r'<script type="application/ld\+json">(.*?)</script>', release_page.read_text(), re.S)
     if block:
         graph = json.loads(block[1])["@graph"]
-        recording = next(node for node in graph if node.get("@type") == "MusicRecording")
+        recording = next((node for node in graph if node.get("@type") == "MusicRecording"), None)
+        if not recording:
+            continue
         catalogue.append((recording["datePublished"], release_page.parent.name))
 catalogue.sort(reverse=True)
 for prefix in ("", "ua/"):

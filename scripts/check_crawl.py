@@ -35,7 +35,9 @@ for url,p in expected.items():
  node=entries[url];relative=p.relative_to(ROOT).as_posix();english=relative.removeprefix('ua/').removesuffix('index.html')
  alternates={n.attrib['hreflang']:n.attrib['href'] for n in node.findall(f'{{{XHTML}}}link')};assert alternates=={'en':BASE+english,'uk':BASE+'ua/'+english,'x-default':BASE+english}
  schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',source,re.S)[1]);recording=next((n for n in schema['@graph'] if n['@type']=='MusicRecording'),None)
- video=recording.get('subjectOf') if recording else None;sitemap_videos=node.findall(f'{{{VIDEO}}}video')
+ album=next((n for n in schema['@graph'] if n['@type']=='MusicAlbum'),None)
+ media=recording or album
+ video=media.get('subjectOf') if media else None;sitemap_videos=node.findall(f'{{{VIDEO}}}video')
  if video:
   assert len(sitemap_videos)==len(doc.frames)==1,p
   vn=sitemap_videos[0];assert vn.findtext(f'{{{VIDEO}}}player_loc')==video['embedUrl']==doc.frames[0]['src']
@@ -50,7 +52,8 @@ for url,p in expected.items():
   other_releases=[x for x in graph[url] if '/releases/' in x and x.rstrip('/') not in [BASE.rstrip('/')+'/releases',BASE.rstrip('/')+'/ua/releases'] and x!=url]
   assert other_releases,p
  if p in [ROOT/'releases/index.html',ROOT/'ua/releases/index.html']:
-  assert 'h2' in doc.heading and 'h3' not in doc.heading,p
+  assert 'h2' in doc.heading and 'h3' in doc.heading,p
+  assert 'class="singles-catalogue"' in source,p
 for start in [BASE,BASE+'ua/']:
  distance={start:0};queue=deque([start])
  while queue:

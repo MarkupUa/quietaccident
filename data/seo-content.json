@@ -108,13 +108,13 @@
     "ctaTarget": "/ua/releases/"
   },
   "/releases/": {
-    "title": "Quiet Accident Releases | Dark Techno Singles & Videos",
-    "description": "Explore the Quiet Accident discography: dark techno, night-drive electronic singles, official artwork, music videos and streaming links.",
+    "title": "Quiet Accident Discography | Dark Techno Albums & Singles",
+    "description": "Explore Quiet Accident albums and singles. Dark techno, night-drive electronic music, Ukrainian vocals, official videos and streaming links.",
     "h1": "RELEASES.",
     "paragraphs": [
-      "Explore the official Quiet Accident discography: independent dark electronic music shaped by driving rhythms, deep bass and cinematic atmosphere.",
+      "Explore the official Quiet Accident discography, including full-length albums and singles. Discover dark techno, night-drive electronic music, Ukrainian vocal elements and cinematic sound.",
       "Every release follows a different route through the night. Some tracks explore the intensity of driving techno and club-focused electronics; others combine atmospheric sound design, Ukrainian vocal phrases or familiar melodic motifs in unexpected electronic settings.",
-      "Browse the published singles, watch their official videos and follow the links to listen on your preferred music platform."
+      "Browse the albums and singles, watch their official videos and follow the links to listen on your preferred music platform."
     ],
     "cardDescriptions": {
       "Night Vector": "The debut release. Dark electronic music for empty roads and city lights.",
@@ -131,11 +131,11 @@
     }
   },
   "/ua/releases/": {
-    "title": "Релізи Quiet Accident | Темне техно та електронна музика",
-    "description": "Усі релізи Quiet Accident: темне техно, музика для нічних поїздок, український вокал, обкладинки, офіційні відео та посилання для прослуховування.",
+    "title": "Дискографія Quiet Accident | Альбоми та сингли",
+    "description": "Альбоми та сингли Quiet Accident: темне техно, електронна музика для нічних поїздок, український вокал, офіційні відео й посилання на стримінги.",
     "h1": "РЕЛІЗИ.",
     "paragraphs": [
-      "Відкрий дискографію Quiet Accident — незалежного проєкту темної електронної музики, у якій драйвові ритми, глибокий бас і кінематографічна атмосфера створюють відчуття руху.",
+      "Відкрий офіційну дискографію Quiet Accident — повноформатні альбоми та сингли. Темне техно, електронна музика для нічних поїздок, український вокал і кінематографічне звучання.",
       "Кожен реліз прокладає власний маршрут крізь ніч. Одні композиції передають енергію клубного техно, інші поєднують атмосферне електронне звучання, короткі українські вокальні фрази або знайомі мелодійні мотиви в новому музичному контексті.",
       "Обирай сингл, дивись офіційне відео та переходь до прослуховування на зручній музичній платформі."
     ],

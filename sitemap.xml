@@ -175,6 +175,16 @@
     </video:video>
   </url>
   <url>
+    <loc>https://quietaccident.com/releases/no-fixed-route/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/no-fixed-route/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/no-fixed-route/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/no-fixed-route/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/No_Fixed_Route.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://quietaccident.com/releases/pid-shkiroiu/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/pid-shkiroiu/" />
@@ -393,6 +403,16 @@
       <video:duration>239</video:duration>
       <video:publication_date>2026-09-25T09:00:21-07:00</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://quietaccident.com/ua/releases/no-fixed-route/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/no-fixed-route/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/no-fixed-route/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/no-fixed-route/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/No_Fixed_Route.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/pid-shkiroiu/</loc>
