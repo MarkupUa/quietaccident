@@ -14,3 +14,5 @@ scripts/check_ai_seo.py
 scripts/check_approved_content.py
 scripts/check-browser.cjs
 scripts/seo_content.py
+docs/*
+

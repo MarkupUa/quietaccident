@@ -98,9 +98,9 @@ window.QA_ALBUMS = [
       {
         "position": 12,
         "title": "Critical Status",
-        "titleUk": "Critical Status",
+        "titleUk": "Критичний статус",
         "duration": "PT4M2S",
-        "releaseSlug": null
+        "releaseSlug": "critical-status"
       },
       {
         "position": 13,

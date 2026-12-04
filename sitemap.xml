@@ -67,6 +67,16 @@
     </video:video>
   </url>
   <url>
+    <loc>https://quietaccident.com/releases/critical-status/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/critical-status/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/critical-status/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/critical-status/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/Critical-Status.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://quietaccident.com/releases/dodai-vohniu/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/dodai-vohniu/" />
@@ -285,6 +295,16 @@
       <video:duration>248</video:duration>
       <video:publication_date>2026-11-13T08:00:34-08:00</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://quietaccident.com/ua/releases/critical-status/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quietaccident.com/releases/critical-status/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://quietaccident.com/ua/releases/critical-status/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quietaccident.com/releases/critical-status/" />
+    <image:image>
+      <image:loc>https://quietaccident.com/assets/images/releases/Critical-Status.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/dodai-vohniu/</loc>

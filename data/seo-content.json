@@ -127,7 +127,8 @@
       "Chervona Zona": "Dark driving techno built around speed, pressure and movement.",
       "Night Pulse": "Deep sub-bass, Ukrainian vocals and a darker club-focused groove.",
       "Pid Shkiroiu": "Earth-shaking sub-bass, trumpet accents and haunting Ukrainian whispers.",
-      "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals."
+      "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals.",
+      "Critical Status": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples."
     }
   },
   "/ua/releases/": {
@@ -150,7 +151,8 @@
       "Червона зона": "Темне драйвове техно, побудоване навколо швидкості й напруги.",
       "Нічний пульс": "Глибокий саббас, український вокал і похмурий клубний грув.",
       "Під шкірою": "Потужний саббас, акценти труби й моторошний український шепіт.",
-      "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом."
+      "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом.",
+      "Критичний статус": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами."
     }
   },
   "/releases/night-vector/": {
@@ -514,5 +516,75 @@
       "en"
     ],
     "localizedRecordingUrl": true
+  },
+  "/releases/critical-status/": {
+    "title": "Critical Status — Dark Industrial Techno | Quiet Accident",
+    "description": "Critical Status by Quiet Accident: dark industrial techno with deep bass, mechanical rhythms, cyberpunk atmosphere and Ukrainian vocal samples.",
+    "h1": "Critical Status",
+    "hero": "System status... CRITICAL.\n\nCritical Status by Quiet Accident is a dark industrial techno track combining deep sub-bass, mechanical rhythms, cold synthetic announcements and raw Ukrainian vocal samples.\n\nA cyberpunk-inspired system failure transformed into heavy electronic sound.",
+    "heroParagraphs": [
+      "System status... CRITICAL.",
+      "Critical Status by Quiet Accident is a dark industrial techno track combining deep sub-bass, mechanical rhythms, cold synthetic announcements and raw Ukrainian vocal samples.",
+      "A cyberpunk-inspired system failure transformed into heavy electronic sound."
+    ],
+    "catalogueDescription": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples.",
+    "aboutHeading": "Dark Industrial Techno and Cyberpunk Electronic Music",
+    "paragraphs": [
+      "Critical Status explores the darker, more industrial side of Quiet Accident. Built around deep sub-bass, a powerful kick and mechanical percussion, the track creates the atmosphere of a system approaching complete failure.",
+      "A cold synthetic voice announces the critical system status, while contrasting Ukrainian vocal fragments interrupt the mechanical precision of the electronic arrangement. Glitch-inspired transitions, dramatic pauses and rhythmic pressure turn the malfunction into part of the music itself.",
+      "The combination of industrial techno, cyberpunk atmosphere and dark humour gives Critical Status a distinct identity within the Quiet Accident catalogue.",
+      "Designed for night drives, futuristic cityscapes, automotive visuals and listeners who enjoy heavy electronic music with an unconventional character.",
+      "System failure is not the end.",
+      "It is the drop."
+    ],
+    "artworkAlt": "Critical Status — official dark industrial techno single cover by Quiet Accident",
+    "ogImageAlt": "Critical Status by Quiet Accident — official single artwork",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "Critical Status",
+    "recordingAlternateName": "Критичний статус",
+    "recordingGenres": [
+      "Industrial Techno",
+      "Dark Techno",
+      "Electronic"
+    ],
+    "recordingDescription": "Critical Status by Quiet Accident is a dark industrial techno track combining deep sub-bass, mechanical rhythms, cold synthetic announcements and raw Ukrainian vocal samples.",
+    "streamingHeading": "Listen to Critical Status",
+    "related": "Explore More Music by Quiet Accident"
+  },
+  "/ua/releases/critical-status/": {
+    "title": "Критичний статус — темне індустріальне техно | Quiet Accident",
+    "description": "«Критичний статус» від Quiet Accident — темне індустріальне техно, глибокий бас, механічні ритми, кіберпанкова атмосфера й український голос.",
+    "h1": "Критичний статус",
+    "hero": "System status... CRITICAL.\n\n«Критичний статус» від Quiet Accident — темне індустріальне техно, що поєднує глибокий саббас, механічні ритми, холодний синтетичний голос і виразні українські вокальні фрагменти.\n\nКіберпанковий системний збій, перетворений на потужне електронне звучання.",
+    "heroParagraphs": [
+      "System status... CRITICAL.",
+      "«Критичний статус» від Quiet Accident — темне індустріальне техно, що поєднує глибокий саббас, механічні ритми, холодний синтетичний голос і виразні українські вокальні фрагменти.",
+      "Кіберпанковий системний збій, перетворений на потужне електронне звучання."
+    ],
+    "catalogueDescription": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами.",
+    "aboutHeading": "Темне індустріальне техно та кіберпанкова електронна музика",
+    "paragraphs": [
+      "«Критичний статус» розкриває темніший та більш індустріальний бік Quiet Accident. Глибокий саббас, потужна бочка й механічна перкусія створюють атмосферу системи, що наближається до повного збою.",
+      "Холодний синтетичний голос повідомляє про критичний стан системи, а контрастні українські вокальні фрагменти порушують механічну точність електронного аранжування. Глітч-ефекти, драматичні паузи та ритмічна напруга перетворюють сам збій на частину музики.",
+      "Поєднання індустріального техно, кіберпанкової атмосфери й чорного гумору надає композиції особливого характеру та вирізняє її серед інших релізів Quiet Accident.",
+      "Це музика для нічних поїздок, футуристичних міських пейзажів, автомобільних відео та шанувальників потужного електронного звучання.",
+      "Системний збій — це не кінець.",
+      "Це дроп."
+    ],
+    "artworkAlt": "Критичний статус — офіційна обкладинка індустріального техно-синглу Quiet Accident",
+    "ogImageAlt": "Критичний статус від Quiet Accident — офіційна обкладинка синглу",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "Critical Status",
+    "recordingAlternateName": "Критичний статус",
+    "recordingGenres": [
+      "Industrial Techno",
+      "Dark Techno",
+      "Electronic"
+    ],
+    "recordingDescription": "«Критичний статус» від Quiet Accident — темне індустріальне техно, що поєднує глибокий саббас, механічні ритми, холодний синтетичний голос і виразні українські вокальні фрагменти.",
+    "streamingHeading": "Слухати «Критичний статус»",
+    "related": "Більше музики від Quiet Accident"
   }
 }
