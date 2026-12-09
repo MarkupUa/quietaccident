@@ -1,12 +1,9 @@
 .nojekyll
-scripts/*
-!scripts/*.py
-!scripts/*.cjs
+scripts/
+docs/
 README.md
 
 # Все скрытые папки проекта
 **/.*/
 AGENTS.md
 SEO_AUDIT.md
-scripts/
-docs/

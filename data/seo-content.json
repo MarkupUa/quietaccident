@@ -108,13 +108,13 @@
     "ctaTarget": "/ua/releases/"
   },
   "/releases/": {
-    "title": "Quiet Accident Releases | Dark Techno Singles & Videos",
-    "description": "Explore the Quiet Accident discography: dark techno, night-drive electronic singles, official artwork, music videos and streaming links.",
+    "title": "Quiet Accident Discography | Dark Techno Albums & Singles",
+    "description": "Explore Quiet Accident albums and singles. Dark techno, night-drive electronic music, Ukrainian vocals, official videos and streaming links.",
     "h1": "RELEASES.",
     "paragraphs": [
-      "Explore the official Quiet Accident discography: independent dark electronic music shaped by driving rhythms, deep bass and cinematic atmosphere.",
+      "Explore the official Quiet Accident discography, including full-length albums and singles. Discover dark techno, night-drive electronic music, Ukrainian vocal elements and cinematic sound.",
       "Every release follows a different route through the night. Some tracks explore the intensity of driving techno and club-focused electronics; others combine atmospheric sound design, Ukrainian vocal phrases or familiar melodic motifs in unexpected electronic settings.",
-      "Browse the published singles, watch their official videos and follow the links to listen on your preferred music platform."
+      "Browse the albums and singles, watch their official videos and follow the links to listen on your preferred music platform."
     ],
     "cardDescriptions": {
       "Night Vector": "The debut release. Dark electronic music for empty roads and city lights.",
@@ -127,15 +127,19 @@
       "Chervona Zona": "Dark driving techno built around speed, pressure and movement.",
       "Night Pulse": "Deep sub-bass, Ukrainian vocals and a darker club-focused groove.",
       "Pid Shkiroiu": "Earth-shaking sub-bass, trumpet accents and haunting Ukrainian whispers.",
-      "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals."
+      "Shibuya Night": "Japanese-inspired driving techno with heavy bass and Ukrainian vocals.",
+      "Critical Status": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples.",
+      "Night Vector (Instrumental)": "Dark instrumental electronic music with deep bass, hypnotic rhythms and cinematic night-drive atmosphere. No vocals. Just sound.",
+      "STREET MODE (Instrumental)": "Dark instrumental techno with deep bass, driving rhythms and the atmosphere of a city after midnight.",
+      "Midnight Shchedryk (Instrumental)": "The iconic Ukrainian Shchedryk motif reimagined as cinematic instrumental dark techno with deep bass and cold synthesizers."
     }
   },
   "/ua/releases/": {
-    "title": "Релізи Quiet Accident | Темне техно та електронна музика",
-    "description": "Усі релізи Quiet Accident: темне техно, музика для нічних поїздок, український вокал, обкладинки, офіційні відео та посилання для прослуховування.",
+    "title": "Дискографія Quiet Accident | Альбоми та сингли",
+    "description": "Альбоми та сингли Quiet Accident: темне техно, електронна музика для нічних поїздок, український вокал, офіційні відео й посилання на стримінги.",
     "h1": "РЕЛІЗИ.",
     "paragraphs": [
-      "Відкрий дискографію Quiet Accident — незалежного проєкту темної електронної музики, у якій драйвові ритми, глибокий бас і кінематографічна атмосфера створюють відчуття руху.",
+      "Відкрий офіційну дискографію Quiet Accident — повноформатні альбоми та сингли. Темне техно, електронна музика для нічних поїздок, український вокал і кінематографічне звучання.",
       "Кожен реліз прокладає власний маршрут крізь ніч. Одні композиції передають енергію клубного техно, інші поєднують атмосферне електронне звучання, короткі українські вокальні фрази або знайомі мелодійні мотиви в новому музичному контексті.",
       "Обирай сингл, дивись офіційне відео та переходь до прослуховування на зручній музичній платформі."
     ],
@@ -150,7 +154,11 @@
       "Червона зона": "Темне драйвове техно, побудоване навколо швидкості й напруги.",
       "Нічний пульс": "Глибокий саббас, український вокал і похмурий клубний грув.",
       "Під шкірою": "Потужний саббас, акценти труби й моторошний український шепіт.",
-      "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом."
+      "Shibuya Night": "Драйвове техно з японськими мотивами, потужним басом та українським голосом.",
+      "Критичний статус": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами.",
+      "Night Vector (Instrumental)": "Темна інструментальна електронна музика з глибоким басом, гіпнотичними ритмами та атмосферою нічних доріг. Без слів. Лише звук.",
+      "STREET MODE (Instrumental)": "Темне інструментальне техно з глибоким басом, драйвовими ритмами й атмосферою міста після опівночі.",
+      "Midnight Shchedryk (Instrumental)": "Знаменитий мотив українського «Щедрика» у кінематографічному інструментальному техно з глибоким басом і холодними синтезаторами."
     }
   },
   "/releases/night-vector/": {
@@ -162,7 +170,14 @@
     "paragraphs": [
       "Night Vector opens the Quiet Accident catalogue with a clear sense of direction: music for the road after dark. Its atmosphere reflects long stretches of highway, moving lights and the moments when an electronic rhythm becomes part of the journey.",
       "As the project's first single, Night Vector establishes the connection between dark electronic music, cinematic imagery and driving energy that runs through later releases. Listen to the track on your preferred streaming platform or watch the official video to experience its night-drive identity."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ALTERNATIVE VERSION",
+      "heading": "Night Vector (Instrumental)",
+      "paragraph": "Experience Night Vector without vocals. Dark electronic sound, deep bass and uninterrupted night-drive atmosphere.",
+      "cta": "Listen to the Instrumental Version ↗",
+      "target": "/releases/night-vector-instrumental/"
+    }
   },
   "/ua/releases/night-vector/": {
     "title": "Night Vector — музика для нічних доріг | Quiet Accident",
@@ -173,7 +188,14 @@
     "paragraphs": [
       "Night Vector відкриває каталог Quiet Accident і задає його головний напрям — музику для дороги після заходу сонця. Атмосфера композиції нагадує довгі автостради, вогні, що пролітають повз, і миті, коли електронний ритм стає частиною подорожі.",
       "Як перший сингл проєкту, Night Vector закладає зв'язок між темною електронною музикою, кінематографічними образами та енергією руху, який простежується й у наступних релізах. Слухай композицію на улюбленій музичній платформі або дивись офіційне відео."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ІНСТРУМЕНТАЛЬНА ВЕРСІЯ",
+      "heading": "Night Vector (Instrumental)",
+      "paragraph": "Відкрий Night Vector без вокалу. Темне електронне звучання, глибокий бас і безперервна атмосфера нічної дороги.",
+      "cta": "Слухати інструментальну версію ↗",
+      "target": "/ua/releases/night-vector-instrumental/"
+    }
   },
   "/releases/street-mode/": {
     "title": "STREET MODE | Driving Electronic Music — Quiet Accident",
@@ -184,7 +206,14 @@
     "paragraphs": [
       "The city changes character after dark. Streets become quieter, lights stand out against the surrounding darkness and every movement feels more deliberate. STREET MODE builds its identity around that after-hours atmosphere.",
       "This release explores a more street-focused side of Quiet Accident's dark electronic sound, keeping movement and nocturnal tension at the centre. It belongs to the project's growing collection of electronic tracks for night drives, automotive visuals and listening after midnight."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "INSTRUMENTAL VERSION",
+      "heading": "STREET MODE (Instrumental)",
+      "paragraph": "Experience STREET MODE without vocals. Deep bass, driving electronic rhythms and uninterrupted urban night-drive atmosphere.",
+      "cta": "Listen to the Instrumental Version ↗",
+      "target": "/releases/street-mode-instrumental/"
+    }
   },
   "/ua/releases/street-mode/": {
     "title": "STREET MODE — драйвова електронна музика | Quiet Accident",
@@ -195,7 +224,14 @@
     "paragraphs": [
       "Після настання темряви місто змінюється. Вулиці стають тихішими, вогні яскравіше вирізняються на темному тлі, а кожен рух здається більш зосередженим. Саме ця атмосфера лежить в основі STREET MODE.",
       "Реліз розкриває міський бік електронного звучання Quiet Accident, залишаючи нічний рух і напругу в центрі уваги. Це частина музичного каталогу, створеного для нічних поїздок, автомобільних відео та прослуховування після опівночі."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ІНСТРУМЕНТАЛЬНА ВЕРСІЯ",
+      "heading": "STREET MODE (Instrumental)",
+      "paragraph": "Відчуй STREET MODE без вокалу. Глибокий бас, драйвові електронні ритми й атмосфера нічного міста.",
+      "cta": "Слухати інструментальну версію ↗",
+      "target": "/ua/releases/street-mode-instrumental/"
+    }
   },
   "/releases/midnight-shchedryk/": {
     "title": "Midnight Shchedryk | Ukrainian Dark Techno — Quiet Accident",
@@ -206,7 +242,14 @@
     "paragraphs": [
       "Midnight Shchedryk connects a familiar Ukrainian musical motif with the darker electronic world of Quiet Accident. Instead of presenting the melody in a traditional setting, the track places it within a driving techno atmosphere shaped by low frequencies, cold synthesizer textures and increasing tension.",
       "The recognizable motif provides a melodic anchor while the electronic arrangement takes the music in a different direction. The result brings Ukrainian musical heritage into the project's cinematic night-drive aesthetic, leading toward a forceful final section."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "INSTRUMENTAL VERSION",
+      "heading": "Midnight Shchedryk (Instrumental)",
+      "paragraph": "Experience the iconic Ukrainian melody without vocals. Deep bass, cold synthesizers and cinematic instrumental techno.",
+      "cta": "Listen to the Instrumental Version ↗",
+      "target": "/releases/midnight-shchedryk-instrumental/"
+    }
   },
   "/ua/releases/midnight-shchedryk/": {
     "title": "Midnight Shchedryk — «Щедрик» у темному техно | Quiet Accident",
@@ -217,7 +260,14 @@
     "paragraphs": [
       "Midnight Shchedryk поєднує знайомий український музичний мотив із темним електронним світом Quiet Accident. Замість традиційного звучання мелодія опиняється в атмосфері драйвового техно, яку формують низькі частоти, холодні синтезаторні текстури та напруга, що поступово наростає.",
       "Упізнаваний мотив залишається мелодійною основою, тоді як електронне аранжування веде композицію в новому напрямку. Так українська музична спадщина стає частиною кінематографічної атмосфери нічної дороги."
-    ]
+    ],
+    "relatedVersion": {
+      "label": "ІНСТРУМЕНТАЛЬНА ВЕРСІЯ",
+      "heading": "Midnight Shchedryk (Instrumental)",
+      "paragraph": "Відчуй знамениту українську мелодію без вокалу. Глибокий бас, холодні синтезатори та кінематографічне інструментальне техно.",
+      "cta": "Слухати інструментальну версію ↗",
+      "target": "/ua/releases/midnight-shchedryk-instrumental/"
+    }
   },
   "/releases/halia-drift/": {
     "title": "Halia Drift | Ukrainian Folk Meets Dark Techno — Quiet Accident",
@@ -516,5 +566,301 @@
     ],
     "localizedRecordingUrl": true,
     "videoBeforeEditorial": true
+  },
+  "/releases/critical-status/": {
+    "title": "Critical Status — Dark Industrial Techno | Quiet Accident",
+    "description": "Critical Status by Quiet Accident: dark industrial techno with deep bass, mechanical rhythms, cyberpunk atmosphere and Ukrainian vocal samples.",
+    "h1": "Critical Status",
+    "hero": "System status... CRITICAL.\n\nCritical Status by Quiet Accident is a dark industrial techno track combining deep sub-bass, mechanical rhythms, cold synthetic announcements and raw Ukrainian vocal samples.\n\nA cyberpunk-inspired system failure transformed into heavy electronic sound.",
+    "heroParagraphs": [
+      "System status... CRITICAL.",
+      "Critical Status by Quiet Accident is a dark industrial techno track combining deep sub-bass, mechanical rhythms, cold synthetic announcements and raw Ukrainian vocal samples.",
+      "A cyberpunk-inspired system failure transformed into heavy electronic sound."
+    ],
+    "catalogueDescription": "Dark industrial techno with deep bass, mechanical rhythms, cyberpunk tension and contrasting Ukrainian vocal samples.",
+    "aboutHeading": "Dark Industrial Techno and Cyberpunk Electronic Music",
+    "paragraphs": [
+      "Critical Status explores the darker, more industrial side of Quiet Accident. Built around deep sub-bass, a powerful kick and mechanical percussion, the track creates the atmosphere of a system approaching complete failure.",
+      "A cold synthetic voice announces the critical system status, while contrasting Ukrainian vocal fragments interrupt the mechanical precision of the electronic arrangement. Glitch-inspired transitions, dramatic pauses and rhythmic pressure turn the malfunction into part of the music itself.",
+      "The combination of industrial techno, cyberpunk atmosphere and dark humour gives Critical Status a distinct identity within the Quiet Accident catalogue.",
+      "Designed for night drives, futuristic cityscapes, automotive visuals and listeners who enjoy heavy electronic music with an unconventional character.",
+      "System failure is not the end.",
+      "It is the drop."
+    ],
+    "artworkAlt": "Critical Status — official dark industrial techno single cover by Quiet Accident",
+    "ogImageAlt": "Critical Status by Quiet Accident — official single artwork",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "Critical Status",
+    "recordingAlternateName": "Критичний статус",
+    "recordingGenres": [
+      "Industrial Techno",
+      "Dark Techno",
+      "Electronic"
+    ],
+    "recordingDescription": "Critical Status by Quiet Accident is a dark industrial techno track combining deep sub-bass, mechanical rhythms, cold synthetic announcements and raw Ukrainian vocal samples.",
+    "streamingHeading": "Listen to Critical Status",
+    "related": "Explore More Music by Quiet Accident"
+  },
+  "/ua/releases/critical-status/": {
+    "title": "Критичний статус — темне індустріальне техно | Quiet Accident",
+    "description": "«Критичний статус» від Quiet Accident — темне індустріальне техно, глибокий бас, механічні ритми, кіберпанкова атмосфера й український голос.",
+    "h1": "Критичний статус",
+    "hero": "System status... CRITICAL.\n\n«Критичний статус» від Quiet Accident — темне індустріальне техно, що поєднує глибокий саббас, механічні ритми, холодний синтетичний голос і виразні українські вокальні фрагменти.\n\nКіберпанковий системний збій, перетворений на потужне електронне звучання.",
+    "heroParagraphs": [
+      "System status... CRITICAL.",
+      "«Критичний статус» від Quiet Accident — темне індустріальне техно, що поєднує глибокий саббас, механічні ритми, холодний синтетичний голос і виразні українські вокальні фрагменти.",
+      "Кіберпанковий системний збій, перетворений на потужне електронне звучання."
+    ],
+    "catalogueDescription": "Темне індустріальне техно з глибоким басом, механічними ритмами, кіберпанковою напругою та українськими вокальними фрагментами.",
+    "aboutHeading": "Темне індустріальне техно та кіберпанкова електронна музика",
+    "paragraphs": [
+      "«Критичний статус» розкриває темніший та більш індустріальний бік Quiet Accident. Глибокий саббас, потужна бочка й механічна перкусія створюють атмосферу системи, що наближається до повного збою.",
+      "Холодний синтетичний голос повідомляє про критичний стан системи, а контрастні українські вокальні фрагменти порушують механічну точність електронного аранжування. Глітч-ефекти, драматичні паузи та ритмічна напруга перетворюють сам збій на частину музики.",
+      "Поєднання індустріального техно, кіберпанкової атмосфери й чорного гумору надає композиції особливого характеру та вирізняє її серед інших релізів Quiet Accident.",
+      "Це музика для нічних поїздок, футуристичних міських пейзажів, автомобільних відео та шанувальників потужного електронного звучання.",
+      "Системний збій — це не кінець.",
+      "Це дроп."
+    ],
+    "artworkAlt": "Критичний статус — офіційна обкладинка індустріального техно-синглу Quiet Accident",
+    "ogImageAlt": "Критичний статус від Quiet Accident — офіційна обкладинка синглу",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "Critical Status",
+    "recordingAlternateName": "Критичний статус",
+    "recordingGenres": [
+      "Industrial Techno",
+      "Dark Techno",
+      "Electronic"
+    ],
+    "recordingDescription": "«Критичний статус» від Quiet Accident — темне індустріальне техно, що поєднує глибокий саббас, механічні ритми, холодний синтетичний голос і виразні українські вокальні фрагменти.",
+    "streamingHeading": "Слухати «Критичний статус»",
+    "related": "Більше музики від Quiet Accident"
+  },
+  "/releases/night-vector-instrumental/": {
+    "title": "Night Vector (Instrumental) | Night Drive Music — Quiet Accident",
+    "description": "Listen to Night Vector (Instrumental) by Quiet Accident. Dark electronic night-drive music with deep bass, hypnotic rhythms and no vocals.",
+    "h1": "Night Vector (Instrumental)",
+    "hero": "Night Vector (Instrumental) is the vocal-free version of Quiet Accident's debut track. Dark electronic sound, deep bass and hypnotic rhythms create a cinematic atmosphere for night drives, empty highways and cities after midnight.",
+    "catalogueDescription": "Dark instrumental electronic music with deep bass, hypnotic rhythms and cinematic night-drive atmosphere. No vocals. Just sound.",
+    "aboutHeading": "Instrumental Electronic Music for Night Drives",
+    "paragraphs": [
+      "Night Vector (Instrumental) returns to the atmosphere that introduced Quiet Accident: night roads, moving city lights and the feeling of constant forward motion.",
+      "Without vocals, the electronic sound takes centre stage. Deep low frequencies, rhythmic movement and cinematic atmosphere create an uninterrupted listening experience, allowing the music to become part of the journey.",
+      "The instrumental version is designed for listeners who enjoy dark electronic music without spoken or sung vocal elements. Its nocturnal character makes it a natural soundtrack for long drives, late-night listening and automotive-inspired visual experiences.",
+      "Night Vector (Instrumental) offers another perspective on the composition that opened the Quiet Accident catalogue.",
+      "The same night. The same road. No words. Just sound."
+    ],
+    "artworkAlt": "Night Vector (Instrumental) — official instrumental track artwork by Quiet Accident",
+    "ogImageAlt": "Night Vector (Instrumental) by Quiet Accident — official artwork",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "Night Vector (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Electronic",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Night Vector (Instrumental) is the vocal-free version of Quiet Accident's debut track. Dark electronic sound, deep bass and hypnotic rhythms create a cinematic atmosphere for night drives, empty highways and cities after midnight.",
+    "relatedVersion": {
+      "label": "ORIGINAL VERSION",
+      "heading": "Discover the Original Version",
+      "paragraph": "Discover Night Vector, the original debut single by Quiet Accident, and explore another perspective on the track that started the project.",
+      "cta": "Listen to the Original Night Vector ↗",
+      "target": "/releases/night-vector/"
+    }
+  },
+  "/ua/releases/night-vector-instrumental/": {
+    "title": "Night Vector (Instrumental) — музика без вокалу | Quiet Accident",
+    "description": "Слухай Night Vector (Instrumental) від Quiet Accident. Темна інструментальна електронна музика для нічних поїздок із глибоким басом і гіпнотичними ритмами.",
+    "h1": "Night Vector (Instrumental)",
+    "hero": "Night Vector (Instrumental) — інструментальна версія дебютної композиції Quiet Accident. Темне електронне звучання, глибокий бас і гіпнотичні ритми створюють кінематографічну атмосферу нічних поїздок, порожніх автострад і міст після опівночі.",
+    "catalogueDescription": "Темна інструментальна електронна музика з глибоким басом, гіпнотичними ритмами та атмосферою нічних доріг. Без слів. Лише звук.",
+    "aboutHeading": "Інструментальна електронна музика для нічних поїздок",
+    "paragraphs": [
+      "Night Vector (Instrumental) повертає до атмосфери, з якої розпочалася історія Quiet Accident: нічні дороги, міські вогні, що пролітають повз, і відчуття безперервного руху вперед.",
+      "Без вокалу на перший план виходить саме електронне звучання. Глибокі низькі частоти, ритмічний рух і кінематографічна атмосфера створюють безперервний музичний потік, дозволяючи звуку стати частиною подорожі.",
+      "Інструментальна версія створена для слухачів, які віддають перевагу темній електронній музиці без співу та голосових фрагментів. Її нічна атмосфера підходить для тривалих поїздок, прослуховування після опівночі та візуальних образів автомобільної культури.",
+      "Night Vector (Instrumental) пропонує інший погляд на композицію, з якої розпочався музичний каталог Quiet Accident.",
+      "Та сама ніч. Та сама дорога. Без слів. Лише звук."
+    ],
+    "artworkAlt": "Night Vector (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogImageAlt": "Night Vector (Instrumental) від Quiet Accident — офіційна обкладинка",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "Night Vector (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Electronic",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Night Vector (Instrumental) — інструментальна версія дебютної композиції Quiet Accident. Темне електронне звучання, глибокий бас і гіпнотичні ритми створюють кінематографічну атмосферу нічних поїздок, порожніх автострад і міст після опівночі.",
+    "relatedVersion": {
+      "label": "ОРИГІНАЛЬНА ВЕРСІЯ",
+      "heading": "Відкрий оригінальну версію",
+      "paragraph": "Послухай Night Vector — оригінальний дебютний сингл Quiet Accident — та відкрий іншу версію композиції, з якої розпочалася історія проєкту.",
+      "cta": "Слухати оригінальний Night Vector ↗",
+      "target": "/ua/releases/night-vector/"
+    }
+  },
+  "/releases/street-mode-instrumental/": {
+    "title": "STREET MODE (Instrumental) | Dark Driving Techno — Quiet Accident",
+    "description": "Listen to STREET MODE (Instrumental) by Quiet Accident. Dark instrumental techno, deep bass, driving electronic rhythms and a nocturnal urban atmosphere.",
+    "h1": "STREET MODE (Instrumental)",
+    "hero": "STREET MODE (Instrumental) takes the dark electronic sound of Quiet Accident into the streets after midnight. Deep bass, driving rhythms and urban tension create an immersive instrumental soundtrack without vocals.",
+    "catalogueDescription": "Dark instrumental techno with deep bass, driving rhythms and the atmosphere of a city after midnight.",
+    "aboutHeading": "Dark Instrumental Techno for Night Drives",
+    "paragraphs": [
+      "When the city falls silent, the rhythm takes over.",
+      "STREET MODE (Instrumental) explores the atmosphere of nocturnal streets, illuminated tunnels and neon reflections on asphalt. Without vocals, the focus shifts entirely to the electronic rhythm, deep low frequencies and continuous sense of movement.",
+      "The instrumental version reveals another side of the original STREET MODE, allowing its electronic atmosphere to unfold without words. It is music for urban night drives, late-night listening, automotive visuals and fans of dark instrumental techno.",
+      "No voices. No distractions. Just the city and the rhythm."
+    ],
+    "artworkAlt": "STREET MODE (Instrumental) — official artwork by Quiet Accident",
+    "ogImageAlt": "STREET MODE (Instrumental) — official artwork by Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "STREET MODE (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "STREET MODE (Instrumental) takes the dark electronic sound of Quiet Accident into the streets after midnight. Deep bass, driving rhythms and urban tension create an immersive instrumental soundtrack without vocals.",
+    "relatedVersion": {
+      "label": "ORIGINAL VERSION",
+      "heading": "STREET MODE",
+      "paragraph": "Discover the original STREET MODE by Quiet Accident and experience another side of its dark urban electronic atmosphere.",
+      "cta": "Listen to the Original Version ↗",
+      "target": "/releases/street-mode/",
+      "relatedMusic": {
+        "text": "Continue your night-drive journey with Night Vector (Instrumental).",
+        "target": "/releases/night-vector-instrumental/"
+      }
+    }
+  },
+  "/ua/releases/street-mode-instrumental/": {
+    "title": "STREET MODE (Instrumental) — драйвове техно без вокалу | Quiet Accident",
+    "description": "Слухай STREET MODE (Instrumental) від Quiet Accident. Темне інструментальне техно, глибокий бас, драйвові ритми й атмосфера нічного міста.",
+    "h1": "STREET MODE (Instrumental)",
+    "hero": "STREET MODE (Instrumental) переносить темне електронне звучання Quiet Accident на міські вулиці після опівночі. Глибокий бас, драйвові ритми й урбаністична напруга створюють атмосферний інструментальний саундтрек без вокалу.",
+    "catalogueDescription": "Темне інструментальне техно з глибоким басом, драйвовими ритмами й атмосферою міста після опівночі.",
+    "aboutHeading": "Темне інструментальне техно для нічних поїздок",
+    "paragraphs": [
+      "Коли місто затихає, залишається ритм.",
+      "STREET MODE (Instrumental) передає атмосферу нічних вулиць, освітлених тунелів і неонових відблисків на асфальті. Без вокалу вся увага зосереджується на електронному ритмі, глибоких низьких частотах і відчутті безперервного руху.",
+      "Інструментальна версія розкриває інший бік оригінальної композиції STREET MODE, дозволяючи її електронній атмосфері розгорнутися без слів. Це музика для нічних поїздок містом, прослуховування після опівночі, автомобільних відео та шанувальників темного інструментального техно.",
+      "Без голосів. Без зайвого. Лише місто та ритм."
+    ],
+    "artworkAlt": "STREET MODE (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogImageAlt": "STREET MODE (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "STREET MODE (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "STREET MODE (Instrumental) переносить темне електронне звучання Quiet Accident на міські вулиці після опівночі. Глибокий бас, драйвові ритми й урбаністична напруга створюють атмосферний інструментальний саундтрек без вокалу.",
+    "relatedVersion": {
+      "label": "ОРИГІНАЛЬНА ВЕРСІЯ",
+      "heading": "STREET MODE",
+      "paragraph": "Відкрий оригінальну композицію STREET MODE від Quiet Accident та відчуй інший бік її темної електронної атмосфери нічного міста.",
+      "cta": "Слухати оригінальну версію ↗",
+      "target": "/ua/releases/street-mode/",
+      "relatedMusic": {
+        "text": "Продовж нічну музичну подорож разом із Night Vector (Instrumental).",
+        "target": "/ua/releases/night-vector-instrumental/"
+      }
+    }
+  },
+  "/releases/midnight-shchedryk-instrumental/": {
+    "title": "Midnight Shchedryk (Instrumental) | Ukrainian Dark Techno — Quiet Accident",
+    "description": "Midnight Shchedryk (Instrumental) by Quiet Accident transforms the iconic Ukrainian Shchedryk melody into cinematic dark techno with deep bass and no vocals.",
+    "h1": "Midnight Shchedryk (Instrumental)",
+    "hero": "Midnight Shchedryk (Instrumental) brings the iconic Ukrainian four-note Shchedryk motif into the world of dark instrumental techno. Deep bass, cold synthesizers and cinematic electronic rhythms create a powerful night-drive atmosphere without vocals.",
+    "catalogueDescription": "The iconic Ukrainian Shchedryk motif reimagined as cinematic instrumental dark techno with deep bass and cold synthesizers.",
+    "aboutHeading": "Ukrainian Shchedryk Reimagined as Instrumental Dark Techno",
+    "paragraphs": [
+      "Four notes. Centuries of musical heritage. A completely different atmosphere.",
+      "Midnight Shchedryk (Instrumental) reimagines the famous Ukrainian melody associated internationally with Carol of the Bells through the dark electronic sound of Quiet Accident.",
+      "Without vocals, the recognizable melodic motif becomes the central element of the composition. Deep low frequencies, cold synthesizer textures and driving electronic rhythms transform the familiar melody into a cinematic journey through darkness.",
+      "Moving beyond its traditional seasonal associations, the track connects Ukrainian musical heritage with modern instrumental techno and night-drive culture.",
+      "A timeless melody. A darker world. No words needed."
+    ],
+    "artworkAlt": "Midnight Shchedryk (Instrumental) — official Ukrainian dark techno artwork by Quiet Accident",
+    "ogImageAlt": "Midnight Shchedryk (Instrumental) — official Ukrainian dark techno artwork by Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "uk_UA",
+    "recordingName": "Midnight Shchedryk (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Midnight Shchedryk (Instrumental) brings the iconic Ukrainian four-note Shchedryk motif into the world of dark instrumental techno. Deep bass, cold synthesizers and cinematic electronic rhythms create a powerful night-drive atmosphere without vocals.",
+    "relatedVersion": {
+      "label": "ORIGINAL VERSION",
+      "heading": "Midnight Shchedryk",
+      "paragraph": "Discover the original Midnight Shchedryk by Quiet Accident, where Ukrainian musical heritage meets cinematic dark driving techno.",
+      "cta": "Listen to the Original Version ↗",
+      "target": "/releases/midnight-shchedryk/",
+      "relatedMusicIntro": "Continue your journey through the instrumental world of Quiet Accident:",
+      "relatedMusicLinks": [
+        {
+          "text": "Night Vector (Instrumental)",
+          "target": "/releases/night-vector-instrumental/"
+        },
+        {
+          "text": "STREET MODE (Instrumental)",
+          "target": "/releases/street-mode-instrumental/"
+        }
+      ]
+    }
+  },
+  "/ua/releases/midnight-shchedryk-instrumental/": {
+    "title": "Midnight Shchedryk (Instrumental) — «Щедрик» у темному техно | Quiet Accident",
+    "description": "Midnight Shchedryk (Instrumental) від Quiet Accident — інструментальне переосмислення українського «Щедрика» у стилі темного техно з глибоким басом.",
+    "h1": "Midnight Shchedryk (Instrumental)",
+    "hero": "Midnight Shchedryk (Instrumental) переносить знаменитий чотиринотний мотив українського «Щедрика» у світ темного інструментального техно. Глибокий бас, холодні синтезатори та кінематографічні електронні ритми створюють атмосферу нічної дороги без вокалу.",
+    "catalogueDescription": "Знаменитий мотив українського «Щедрика» у кінематографічному інструментальному техно з глибоким басом і холодними синтезаторами.",
+    "aboutHeading": "Український «Щедрик» у темному інструментальному техно",
+    "paragraphs": [
+      "Чотири ноти. Століття музичної спадщини. Зовсім інша атмосфера.",
+      "Midnight Shchedryk (Instrumental) переосмислює відому українську мелодію «Щедрика», яка здобула світову популярність завдяки Carol of the Bells, крізь темне електронне звучання Quiet Accident.",
+      "Без вокалу впізнаваний мелодійний мотив стає центральним елементом композиції. Глибокі низькі частоти, холодні синтезаторні текстури та драйвові електронні ритми перетворюють знайому мелодію на кінематографічну подорож крізь темряву.",
+      "Виходячи за межі традиційних святкових асоціацій, композиція поєднує українську музичну спадщину із сучасним інструментальним техно та атмосферою нічних поїздок.",
+      "Мелодія поза часом. Темніший світ. Слова не потрібні."
+    ],
+    "artworkAlt": "Midnight Shchedryk (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogImageAlt": "Midnight Shchedryk (Instrumental) — офіційна обкладинка інструментальної композиції Quiet Accident",
+    "ogType": "music.song",
+    "ogLocaleAlternate": "en_US",
+    "recordingName": "Midnight Shchedryk (Instrumental)",
+    "recordingGenres": [
+      "Dark Electronic",
+      "Instrumental Techno",
+      "Driving Techno"
+    ],
+    "recordingDescription": "Midnight Shchedryk (Instrumental) переносить знаменитий чотиринотний мотив українського «Щедрика» у світ темного інструментального техно. Глибокий бас, холодні синтезатори та кінематографічні електронні ритми створюють атмосферу нічної дороги без вокалу.",
+    "relatedVersion": {
+      "label": "ОРИГІНАЛЬНА ВЕРСІЯ",
+      "heading": "Midnight Shchedryk",
+      "paragraph": "Відкрий оригінальну композицію Midnight Shchedryk від Quiet Accident, у якій українська музична спадщина поєднується з кінематографічним темним техно.",
+      "cta": "Слухати оригінальну версію ↗",
+      "target": "/ua/releases/midnight-shchedryk/",
+      "relatedMusicIntro": "Продовж подорож інструментальним світом Quiet Accident:",
+      "relatedMusicLinks": [
+        {
+          "text": "Night Vector (Instrumental)",
+          "target": "/ua/releases/night-vector-instrumental/"
+        },
+        {
+          "text": "STREET MODE (Instrumental)",
+          "target": "/ua/releases/street-mode-instrumental/"
+        }
+      ]
+    }
   }
 }
