@@ -184,7 +184,7 @@ window.QA_ALBUMS = [
     "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_m0ws-ltLhy8WQqEIkpe3oIHNKSYtlZ9yc",
     "amazonMusicUrl": "https://www.amazon.com/gp/product/B0HNP4DJ52",
     "tidalUrl": "https://tidal.com/album/no-fixed-route/571473733",
-    "audiomackUrl": "",
+    "audiomackUrl": "https://audiomack.com/quietaccidentmusic/album/no-fixed-route",
     "deezerUrl": "",
     "itunesUrl": ""
   }
