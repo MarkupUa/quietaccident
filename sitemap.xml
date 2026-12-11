@@ -75,6 +75,14 @@
     <image:image>
       <image:loc>https://quietaccident.com/assets/images/releases/Critical-Status.png</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kOmhSjaFug4/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Quiet Accident — Critical Status (Критичний статус) | Dark Industrial Techno [Official Visualizer]</video:title>
+      <video:description>Official visualizer for Critical Status by Quiet Accident.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/kOmhSjaFug4</video:player_loc>
+      <video:duration>243</video:duration>
+      <video:publication_date>2026-12-11T09:18:18+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://quietaccident.com/releases/dodai-vohniu/</loc>
@@ -343,6 +351,14 @@
     <image:image>
       <image:loc>https://quietaccident.com/assets/images/releases/Critical-Status.png</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kOmhSjaFug4/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Quiet Accident — Critical Status (Критичний статус) | Dark Industrial Techno [Official Visualizer]</video:title>
+      <video:description>Офіційний візуалайзер треку «Критичний статус» від Quiet Accident.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/kOmhSjaFug4</video:player_loc>
+      <video:duration>243</video:duration>
+      <video:publication_date>2026-12-11T09:18:18+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://quietaccident.com/ua/releases/dodai-vohniu/</loc>
