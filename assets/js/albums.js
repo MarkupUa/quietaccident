@@ -9,14 +9,14 @@ window.QA_ALBUMS = [
     "artist": "Quiet Accident",
     "label": "Molotko Media Group",
     "releaseDate": "2026-12-11",
-    "status": "upcoming",
+    "status": "released",
     "published": true,
     "featured": true,
     "debut": true,
     "artwork": "assets/images/releases/No_Fixed_Route.png",
     "trackCount": 15,
     "duration": "PT52M37S",
-    "preSaveUrl": "https://distrokid.com/spotify/auth/?action=hyperfollow&artistNameShortcut=quietaccident&albumIdShortcut=no-fixed-route",
+    "preSaveUrl": "",
     "tracks": [
       {
         "position": 1,
@@ -179,11 +179,11 @@ window.QA_ALBUMS = [
       "Driving Techno",
       "Cinematic Electronic"
     ],
-    "spotifyUrl": "",
-    "appleMusicUrl": "",
-    "youtubeMusicUrl": "",
-    "amazonMusicUrl": "",
-    "tidalUrl": "",
+    "spotifyUrl": "https://open.spotify.com/album/1JgSTaPvOcWgGb9MrAOA7G",
+    "appleMusicUrl": "https://music.apple.com/us/album/no-fixed-route/6824854043?uo=4",
+    "youtubeMusicUrl": "https://music.youtube.com/watch?v=64t4lhkaEKE",
+    "amazonMusicUrl": "https://www.amazon.com/gp/product/B0HNP4DJ52",
+    "tidalUrl": "https://tidal.com/album/no-fixed-route/571473733",
     "audiomackUrl": "",
     "deezerUrl": "",
     "itunesUrl": ""
