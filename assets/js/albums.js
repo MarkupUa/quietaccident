@@ -181,7 +181,7 @@ window.QA_ALBUMS = [
     ],
     "spotifyUrl": "https://open.spotify.com/album/1JgSTaPvOcWgGb9MrAOA7G",
     "appleMusicUrl": "https://music.apple.com/us/album/no-fixed-route/6824854043?uo=4",
-    "youtubeMusicUrl": "https://music.youtube.com/watch?v=64t4lhkaEKE",
+    "youtubeMusicUrl": "https://music.youtube.com/playlist?list=OLAK5uy_m0ws-ltLhy8WQqEIkpe3oIHNKSYtlZ9yc",
     "amazonMusicUrl": "https://www.amazon.com/gp/product/B0HNP4DJ52",
     "tidalUrl": "https://tidal.com/album/no-fixed-route/571473733",
     "audiomackUrl": "",
